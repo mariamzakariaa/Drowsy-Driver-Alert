@@ -7,3 +7,5 @@ __pycache__/
 *.pt
 *.pth
 .venv/
+models/
+data/splits/yawdd_v2/
